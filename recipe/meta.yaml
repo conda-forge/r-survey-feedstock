@@ -3,7 +3,7 @@
 
 package:
   name: r-survey
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8a2ab01759f9acf6000274255edf00e342dfbf320a39fb76d42594e4d262b519
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
